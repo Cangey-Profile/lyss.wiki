@@ -15,7 +15,7 @@ Example: `Example: Welcome {member.mention} to {guild.name}! They have used {inv
 
 To have an embedded events announcer you have to send a special JSON representation of the embed.
 
-You can use [this tool](https://embedbuilder.nadekobot.me/) to generate JSON representations.
-Copy the JSON from the left and paste it into [hastebin](https://hastebin.cc/). Save it (Ctrl + S or the save button on the right)
-Copy the URL and paste it into Discord.
-Your final command would then be `welcomer #general https://hastebin.cc/theurl`.
+1. You can use [this tool](https://embedbuilder.nadekobot.me/) to generate JSON representations.
+2. Copy the JSON from the left and paste it into [hastebin](https://hastebin.cc/). Save it (Ctrl + S or the save button on the right)
+3. Copy the URL and paste it into Discord.
+4. Your final command would then be `welcomer #general https://hastebin.cc/theurl`.
