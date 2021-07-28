@@ -39,7 +39,7 @@ Moderators cannot take any mod action against users of equal or higher permissio
 
 # Prefix 
 
-lyss has a customizable prefix.
+eris has a customizable prefix.
 
 Permission level required: 10
 
@@ -49,7 +49,7 @@ In the rest of the documentation, the prefix is !!, replace it with your custom 
 
 # Logging 
 
-lyss logs all moderation activity, and auto moderations.
+eris logs all moderation activity, and auto moderations.
 
 Permission level required: 10
 
@@ -105,7 +105,7 @@ It is highly encouraged to add a final "ban" condition.
 
 # Time Offset
 
-When lyss logs anything, it uses UTC time. If you wish for the time to be UTC+5 for example, you'd have to set the time offset to 5.
+When eris logs anything, it uses UTC time. If you wish for the time to be UTC+5 for example, you'd have to set the time offset to 5.
 
 Permission level required: 10
 
@@ -119,7 +119,7 @@ Permission level required: 6
 
 `!!viewconfig`
 
-lyss would reply with a [JSON](www.json.org) configuration of your current configuration which you can import using `!!importjson <url>`.
+eris would reply with a [JSON](www.json.org) configuration of your current configuration which you can import using `!!importjson <url>`.
 
 # Giveaways
 
